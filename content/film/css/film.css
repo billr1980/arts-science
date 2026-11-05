@@ -2,6 +2,149 @@
 
 .image-title {
 	text-align: center;
+	margin: 1.5rem auto;
+	padding: 0 1rem;
+}
+
+.main-container {
+	max-width: 1140px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.video-container {
+	max-width: 960px;
+}
+
+.film-meta-container {
+	max-width: 960px;
+}
+
+.editorial-film-page .film-page-header {
+	padding-top: 2rem;
+}
+
+.editorial-film-page .image-title {
+	margin: 0 auto 0.5rem;
+	font-size: 2.5rem;
+}
+
+.editorial-film-page .film-meta {
+	margin-bottom: 1.5rem;
+	color: #5c5c5c;
+	font-size: 1rem;
+	font-weight: 500;
+}
+
+.editorial-film-page .film-player {
+	max-width: 900px;
+	margin-bottom: 0;
+}
+
+.editorial-film-page .film-award {
+	max-width: 320px;
+	margin: 1.5rem auto 2.5rem;
+	text-align: center;
+}
+
+.editorial-film-page .film-award img {
+	max-height: 100px;
+	width: auto;
+}
+
+.editorial-film-page .film-artwork {
+	max-width: 360px;
+	margin: 1.75rem auto 2.25rem;
+	text-align: center;
+}
+
+.editorial-film-page .film-artwork img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+.editorial-film-page .film-details {
+	max-width: 1080px;
+	padding-bottom: 2rem;
+}
+
+.editorial-film-page .film-column-title {
+	margin: 0 0 1rem;
+	text-align: left;
+	font-size: 1.4rem;
+}
+
+.editorial-film-page .film-description {
+	max-width: none;
+	margin: 0 0 1rem;
+	font-size: 1.1rem;
+	line-height: 1.65;
+}
+
+.editorial-film-page .film-emotions {
+	margin: 0 0 1.25rem;
+	padding: 0;
+	list-style: none;
+	font-family: "Cormorant Garamond", Georgia, Times New Roman, serif;
+	font-size: 1.1rem;
+	line-height: 1.6;
+}
+
+.editorial-film-page .film-festival-list {
+	max-width: none;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	font-size: 0.95rem;
+	line-height: 1.45;
+}
+
+.editorial-film-page .film-festival-list li + li {
+	margin-top: 0.5rem;
+	padding-top: 0.5rem;
+	border-top: 1px solid #e1e1e1;
+}
+
+@media (max-width: 767.98px) {
+	.editorial-film-page .image-title {
+		font-size: 2.1rem;
+	}
+
+	.editorial-film-page .film-festivals {
+		margin-top: 1.5rem;
+	}
+}
+
+.dont-diss-page .film-reviews {
+	max-width: 900px;
+	margin-top: 1.75rem;
+	margin-bottom: 2rem;
+}
+
+.dont-diss-page .film-review {
+	margin-bottom: 1rem;
+}
+
+.dont-diss-page .film-review blockquote {
+	margin: 0;
+	padding-left: 1rem;
+	border-left: 3px solid #777;
+	font-family: "Cormorant Garamond", Georgia, Times New Roman, serif;
+	font-size: 1.25rem;
+	line-height: 1.5;
+}
+
+.dont-diss-page .film-review figcaption {
+	margin: 0.65rem 0 0 1rem;
+	color: #555;
+	font-size: 0.9rem;
+}
+
+.dont-diss-page .film-festival-list li + li {
+	margin-top: 0.25rem;
+	padding-top: 0;
+	border-top: 0;
 }
 
 .art-image {
@@ -16,15 +159,22 @@
 
 .film-column-title {
 	text-align: center;
+	margin-bottom: 1rem;
 }
 
 .film-festival-list {
-	text-align: center;
+	max-width: 52ch;
+	margin: 0 auto;
+	line-height: 1.55;
 }
 
 .film-description {
 	font-family: "Cormorant Garamond", Georgia, Times New Roman, serif;
-	font-size: larger;
+	font-size: 1.2rem;
+	line-height: 1.55;
+	max-width: 65ch;
+	margin-left: auto;
+	margin-right: auto;
 }
 
 .film-blurb {
