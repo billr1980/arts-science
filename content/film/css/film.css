@@ -41,6 +41,17 @@
 	margin-bottom: 0;
 }
 
+.editorial-film-page .film-poster {
+	max-width: 900px;
+	margin-bottom: 0;
+}
+
+.editorial-film-page .film-poster img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
 .editorial-film-page .film-award {
 	max-width: 320px;
 	margin: 1.5rem auto 2.5rem;
