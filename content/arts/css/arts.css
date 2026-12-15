@@ -111,6 +111,44 @@
 	object-fit: contain;
 }
 
+.art-triptych {
+	display: grid;
+	grid-template-columns: 0.581fr 1.01fr 0.601fr;
+	max-width: 100%;
+	overflow: visible;
+	border-radius: 0.25rem;
+	box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.art-triptych img {
+	display: block;
+	width: 100%;
+	height: auto;
+	object-fit: contain;
+}
+
+.art-triptych figure {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	margin: 0;
+	background-color: #fff;
+}
+
+.art-triptych figcaption {
+	padding: 0.5rem 0.25rem;
+	text-align: center;
+	font-size: 1.2rem;
+	line-height: 1.2;
+}
+
+.progression-image {
+	height: min(523px, 70vw);
+	width: auto;
+	max-width: 100%;
+	object-fit: contain;
+}
+
 
 .art-summary {
 	font-weight: bold;
